@@ -1,0 +1,104 @@
+id: redmi-watch-5
+label: REDMI Watch 5
+device_type: "465"
+width: 432
+height: 514
+compile_id: "1461256429"
+safe_area:
+  x: 24
+  y: 0
+  width: 384
+  height: 514
+slots:
+  time:
+    x: 54
+    y: 80
+    width: 324
+    height: 120
+  date:
+    x: 126
+    y: 204
+    width: 180
+    height: 36
+  card-left:
+    x: 30
+    y: 326
+    width: 180
+    height: 124
+  card-right:
+    x: 222
+    y: 326
+    width: 180
+    height: 124
+  battery:
+    x: 296
+    y: 30
+    width: 108
+    height: 42
+layout_overrides:
+  invert:
+    time:
+      x: 54
+      y: 278
+      width: 324
+      height: 120
+    date:
+      x: 126
+      y: 404
+      width: 180
+      height: 36
+    card-left:
+      x: 30
+      y: 94
+      width: 180
+      height: 124
+    card-right:
+      x: 222
+      y: 94
+      width: 180
+      height: 124
+  banner:
+    time:
+      x: 54
+      y: 16
+      width: 324
+      height: 120
+    date:
+      x: 126
+      y: 134
+      width: 180
+      height: 36
+  poster:
+    time:
+      x: 54
+      y: 34
+      width: 324
+      height: 120
+  poster-compact:
+    time:
+      x: 54
+      y: 30
+      width: 324
+      height: 108
+    date:
+      x: 126
+      y: 134
+      width: 180
+      height: 36
+layout_text_sizes:
+  poster-compact:
+    time: 84
+    date: 24
+sources:
+  hour: "0811"
+  minute: "1011"
+  month: "1012"
+  day: "1812"
+  steps: "0821"
+  heart_rate: "0822"
+  battery: "0841"
+animation:
+  max_frames_per_layer: 48
+  max_total_frames: 60
+  min_frame_ms: 40
+  max_frame_ms: 1000

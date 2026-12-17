@@ -1,0 +1,44 @@
+version: 1
+id: digit-template-demo
+name: Navy Gold Digits
+device: redmi-watch-5
+layout: banner
+
+palette:
+  base: "#F5F1E8"
+  surface: "#EFE4C9"
+  foreground: "#242633"
+  accent: "#D9A737"
+  muted: "#827B76"
+
+background:
+  scrim: 0.0
+
+typography:
+  digit_template:
+    image: assets/navy-gold-digits.jpg
+    columns: 5
+    rows: 2
+
+preview:
+  time: "10:08"
+  month: 12
+  day: 17
+  steps: 0
+  heart_rate: 68
+  battery: 87
+
+components:
+  time:
+    slot: time
+    color: foreground
+  date:
+    slot: date
+    color: muted
+  metrics: []
+
+aod:
+  background: "#000000"
+  foreground: "#D8D4CA"
+  muted: "#737068"
+  show_date: true

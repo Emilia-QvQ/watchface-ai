@@ -1,0 +1,59 @@
+version: 1
+id: prism-aod
+name: Prism AOD
+device: redmi-watch-5
+layout: invert
+
+palette:
+  base: "#0B0A13"
+  surface: "#1A1830"
+  foreground: "#F5F0E7"
+  accent: "#57E2B2"
+  muted: "#9B98B3"
+
+background:
+  scrim: 0.14
+
+typography: {}
+
+preview:
+  time: "10:08"
+  month: 12
+  day: 17
+  steps: 8421
+  heart_rate: 68
+  battery: 87
+
+components:
+  time:
+    slot: time
+    color: foreground
+  date:
+    slot: date
+    color: muted
+  metrics:
+    - id: steps
+      slot: card-left
+    - id: heart_rate
+      slot: card-right
+    - id: battery
+      slot: battery
+      color: accent
+
+images:
+  - id: sigil
+    source: assets/sigil.png
+    layer: behind
+    fit: contain
+    opacity: 0.92
+    box:
+      x: 24
+      y: 458
+      width: 44
+      height: 44
+
+aod:
+  background: "#000000"
+  foreground: "#D8D4CA"
+  muted: "#737068"
+  show_date: true

@@ -1,0 +1,41 @@
+version: 1
+id: midnight-pulse
+name: Midnight Pulse
+device: redmi-watch-5
+layout: hero
+
+palette:
+  base: "#050B14"
+  surface: "#102338"
+  foreground: "#F4EFE6"
+  accent: "#FF6438"
+  muted: "#91A4B8"
+
+background:
+  scrim: 0.18
+
+typography: {}
+
+preview:
+  time: "10:08"
+  month: 12
+  day: 17
+  steps: 8421
+  heart_rate: 68
+  battery: 87
+
+components:
+  time:
+    slot: time
+    color: foreground
+  date:
+    slot: date
+    color: muted
+  metrics:
+    - id: steps
+      slot: card-left
+    - id: heart_rate
+      slot: card-right
+    - id: battery
+      slot: battery
+      color: accent

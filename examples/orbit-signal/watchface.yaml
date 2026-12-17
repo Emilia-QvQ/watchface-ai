@@ -1,0 +1,54 @@
+version: 1
+id: orbit-signal
+name: Orbit Signal
+device: redmi-watch-5
+layout: hero
+
+palette:
+  base: "#061019"
+  surface: "#102737"
+  foreground: "#F2EEE3"
+  accent: "#FF7043"
+  muted: "#8FA6B8"
+
+background:
+  scrim: 0.16
+
+typography: {}
+
+preview:
+  time: "10:08"
+  month: 12
+  day: 17
+  steps: 8421
+  heart_rate: 68
+  battery: 87
+
+components:
+  time:
+    slot: time
+    color: foreground
+  date:
+    slot: date
+    color: muted
+  metrics:
+    - id: steps
+      slot: card-left
+    - id: heart_rate
+      slot: card-right
+    - id: battery
+      slot: battery
+      color: accent
+
+animations:
+  - id: orbit
+    source: assets/orbit.png
+    layer: behind
+    fit: contain
+    frame_ms: 70
+    repeat: 0
+    box:
+      x: 56
+      y: 34
+      width: 320
+      height: 220

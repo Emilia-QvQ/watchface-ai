@@ -1,0 +1,85 @@
+version: 1
+id: activity-orbit
+name: Activity Orbit
+device: redmi-watch-5
+layout: hero
+
+palette:
+  base: "#090D18"
+  surface: "#151D32"
+  foreground: "#F2ECDD"
+  accent: "#FF7A4D"
+  muted: "#788BA8"
+
+background:
+  scrim: 0.16
+
+typography: {}
+
+preview:
+  time: "10:08"
+  second: 24
+  month: 12
+  day: 17
+  steps: 3600
+  heart_rate: 68
+  battery: 87
+
+components:
+  metrics:
+    - id: steps
+      slot: card-left
+    - id: heart_rate
+      slot: card-right
+
+analog:
+  center_x: 216
+  center_y: 190
+  radius: 82
+  hour_color: foreground
+  minute_color: foreground
+  second_color: accent
+  show_seconds: true
+  smooth: true
+
+arcs:
+  - id: steps
+    source: steps
+    center_x: 216
+    center_y: 190
+    radius: 97
+    thickness: 7
+    start_angle: -120
+    end_angle: 120
+    max_value: 10000
+    color: accent
+    track_color: muted
+  - id: heart
+    source: heart_rate
+    center_x: 216
+    center_y: 190
+    radius: 108
+    thickness: 5
+    start_angle: -120
+    end_angle: 120
+    max_value: 200
+    color: foreground
+    track_color: muted
+  - id: battery
+    source: battery
+    center_x: 216
+    center_y: 190
+    radius: 117
+    thickness: 3
+    start_angle: -120
+    end_angle: 120
+    max_value: 100
+    color: accent
+    track_color: muted
+    flat_caps: true
+
+aod:
+  background: "#000000"
+  foreground: "#D8D4CA"
+  muted: "#737068"
+  show_date: true

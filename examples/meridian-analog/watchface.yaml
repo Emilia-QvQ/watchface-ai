@@ -1,0 +1,46 @@
+version: 1
+id: meridian-analog
+name: Meridian Analog
+device: redmi-watch-5
+layout: hero
+
+palette:
+  base: "#07110F"
+  surface: "#132A25"
+  foreground: "#F4EAD8"
+  accent: "#FF9B54"
+  muted: "#8BA49A"
+
+background:
+  scrim: 0.12
+
+typography: {}
+
+preview:
+  time: "10:08"
+  second: 24
+  month: 12
+  day: 17
+  steps: 8421
+  heart_rate: 68
+  battery: 87
+
+components:
+  metrics:
+    - id: steps
+      slot: card-left
+    - id: heart_rate
+      slot: card-right
+    - id: battery
+      slot: battery
+      color: accent
+
+analog:
+  center_x: 216
+  center_y: 184
+  radius: 100
+  hour_color: foreground
+  minute_color: foreground
+  second_color: accent
+  show_seconds: true
+  smooth: true
